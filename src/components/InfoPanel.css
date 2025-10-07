@@ -1,0 +1,119 @@
+/* src/components/InfoPanel.css */
+
+.info-box {
+  background-color: var(--color-panel-item);
+  border: 2px solid var(--color-panel-border);
+  padding: 10px;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.info-box p {
+  color: var(--text-secondary);
+  font-size: 10px;
+  text-transform: uppercase;
+}
+
+.blind-box .score-target {
+  font-size: 1.5rem;
+  color: var(--color-accent-gold);
+  padding: 10px 0;
+  min-height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.round-score-box {
+  flex-grow: 1;
+  font-size: 3rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.score-preview-box {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.score-preview-box .calc-display {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin-top: 8px;
+}
+.score-preview-box .calc-display span {
+  font-size: 2rem;
+  padding: 8px 16px;
+  border: 2px solid;
+  border-radius: 8px;
+  color: var(--text-primary);
+}
+.score-preview-box .calc-display .chips {
+  background-color: var(--color-accent-blue);
+  border-color: var(--color-accent-blue-border);
+}
+.score-preview-box .calc-display .multiplier {
+  background-color: var(--color-accent-red);
+  border-color: var(--color-accent-red-border);
+}
+.score-preview-box .calc-display small {
+  font-size: 1.5rem;
+  color: var(--text-secondary);
+  padding: 0 5px;
+}
+.preview-total {
+  margin-top: 10px;
+  font-size: 1.5rem;
+  color: var(--text-secondary);
+}
+
+.actions-area {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+.actions-area button {
+  background-color: #d1d1d1;
+  color: var(--text-dark);
+  border: 2px solid #fff;
+  padding: 15px;
+  font-size: 1rem;
+  cursor: pointer;
+  text-shadow: 1px 1px var(--text-secondary);
+  transition: all 0.1s ease;
+}
+.actions-area button:hover {
+  background-color: #fff;
+  transform: translateY(-2px);
+}
+.actions-area button:disabled {
+  background-color: #555;
+  color: #999;
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+.game-over-text {
+  font-size: 12px;
+  text-align: center;
+  color: var(--color-accent-red);
+}
+
+.stats-box {
+  display: flex;
+  justify-content: space-around;
+  font-size: 14px;
+}
+.money-box {
+  font-size: 32px;
+  background-color: var(--color-accent-gold);
+  color: var(--text-dark);
+  border-color: var(--color-accent-gold-border);
+  text-shadow: 1px 1px var(--color-accent-gold-shadow);
+}

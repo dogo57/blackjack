@@ -1,0 +1,71 @@
+/* src/components/Card.css */
+
+.card {
+  border: 3px solid black;
+  width: 90px;
+  height: 130px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 5px;
+  background-color: white;
+  font-size: 24px;
+  font-weight: bold;
+  box-shadow: 3px 3px 0px rgba(0,0,0,0.5);
+  color: black;
+  cursor: pointer;
+  transition: transform 0.2s ease-out, box-shadow 0.2s ease-out;
+}
+
+.card:not(.back):hover {
+  transform: translateY(-20px);
+  z-index: 10;
+}
+
+/* ***** INÍCIO DA CORREÇÃO ***** */
+
+/* Adicionamos uma transição suave ao wrapper para o movimento de seleção */
+.card-wrapper {
+  transition: transform 0.3s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+/* A carta selecionada agora só é responsável pelo brilho e pela ordem de empilhamento */
+.card.selected {
+  box-shadow: 0px 10px 30px rgba(255, 255, 180, 0.7);
+  z-index: 5;
+}
+
+/* É o WRAPPER que agora levanta a carta para evitar conflitos com a rotação */
+.card-wrapper.selected {
+  transform: translateY(-50px) !important;
+}
+
+/* A carta ainda precisa vir para frente ao passar o mouse por cima, mesmo selecionada */
+.card.selected:hover {
+  z-index: 11;
+}
+/* ***** FIM DA CORREÇÃO ***** */
+
+
+.card .rank, .card .suit {
+  color: inherit;
+}
+.card .suit {
+  align-self: flex-end;
+}
+.card.back {
+  background-color: #ff5555;
+  border-color: #1a1a1a;
+  cursor: default;
+}
+
+
+.card.used {
+  filter: grayscale(80%) brightness(40%);
+  opacity: 0.6;
+  box-shadow: none;
+}
+
+.card.used:hover {
+    transform: none;
+} 

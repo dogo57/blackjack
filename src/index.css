@@ -1,13 +1,15 @@
-body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+/* src/index.css */
+
+@font-face {
+  /* Define o nome que você usará no resto do CSS */
+  font-family: 'Balatrofonte'; 
+  
+  /* Aponta para o arquivo correto na pasta que você criou */
+  src: url('./assets/fonts/balatro.otf') format('opentype'); 
+  
+  font-weight: normal;
+  font-style: normal;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
-}
+/* Importa a fonte do Google como alternativa (fallback) */
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');

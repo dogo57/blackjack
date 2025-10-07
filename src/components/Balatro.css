@@ -1,0 +1,16 @@
+/* src/components/Balatro.css */
+
+.balatro-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0; /* Garante que fique atrás de outros elementos com z-index > 0 */
+  overflow: hidden; /* Previne que o canvas vaze para fora da div */
+}
+
+.balatro-container canvas {
+    width: 100%;
+    height: 100%;
+}

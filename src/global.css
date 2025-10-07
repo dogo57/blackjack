@@ -1,0 +1,61 @@
+/* src/global.css */
+
+:root {
+  --color-background: #121212;
+  --color-green-table: #0d4a30;
+  --color-panel-bg: #242424;
+  --color-panel-item: #1a1a1a;
+  --color-panel-border: #3d3d3d;
+  --color-accent-gold: #f7a409;
+  --color-accent-gold-shadow: #a46d00;
+  --color-accent-gold-border: #fce100;
+  --color-accent-blue: #0f49b8;
+  --color-accent-blue-border: #3f79e8;
+  --color-accent-red: #b80f49;
+  --color-accent-red-border: #e83f79;
+  --text-primary: white;
+  --text-secondary: #a0a0a0;
+  --text-dark: black;
+  
+  --font-pixel: 'Balatrofonte', 'Press Start 2P', cursive;
+}
+
+* {
+  color: var(--text-primary);
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-pixel);
+
+  /* ----- INÍCIO DA ALTERAÇÃO ----- */
+  /* Impede a seleção de texto em qualquer elemento */
+  user-select: none; /* Propriedade padrão */
+  -webkit-user-select: none; /* Para navegadores Chrome, Safari, Opera */
+  -moz-user-select: none; /* Para Firefox */
+  -ms-user-select: none; /* Para Internet Explorer/Edge */
+  /* ----- FIM DA ALTERAÇÃO ----- */
+}
+
+html, body, #root {
+  height: 100%;
+  overflow: hidden;
+  background-color: var(--color-background);
+}
+
+/* Efeito global de scanline */
+@keyframes flicker {
+  0%, 18%, 22%, 25%, 53%, 57%, 100% { opacity: 1; }
+  20%, 24%, 55% { opacity: 0.96; }
+}
+
+.game-container::after {
+  content: " ";
+  display: block;
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: linear-gradient(to bottom, rgba(20, 20, 20, 0) 50%, rgba(0, 0, 0, 0.25) 50%);
+  background-size: 100% 4px;
+  animation: flicker 0.15s infinite;
+  pointer-events: none;
+}

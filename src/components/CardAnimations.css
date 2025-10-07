@@ -1,0 +1,37 @@
+/* src/components/CardAnimations.css */
+
+@keyframes balancedDrift {
+  0% {
+    transform: translate(0, 0) rotateX(0deg) rotateY(-2deg);
+  }
+  25% {
+    transform: translate(3px, -6px) rotateX(1.5deg) rotateY(2deg);
+  }
+  50% {
+    transform: translate(-3px, -3px) rotateX(-1.5deg) rotateY(-2deg);
+  }
+  75% {
+    transform: translate(2px, 0px) rotateX(1deg) rotateY(1.5deg);
+  }
+  100% {
+    transform: translate(0, 0) rotateX(0deg) rotateY(-2deg);
+  }
+}
+
+.idle-animation {
+  animation: balancedDrift 9s ease-in-out infinite;
+  transform-style: preserve-3d;
+}
+
+.card {
+  transition: transform 0.4s cubic-bezier(0.23, 1, 0.32, 1), box-shadow 0.4s ease-out;
+}
+
+/* ***** INÍCIO DA ALTERAÇÃO ***** */
+/* A regra ".card.selected" foi removida daqui para evitar duplicidade */
+/* ***** FIM DA ALTERAÇÃO ***** */
+
+.card.back.idle-animation {
+  animation: none;
+}
+
