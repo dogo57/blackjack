@@ -55,14 +55,10 @@ export function roundReducer(state, action) {
       if (state.gameState !== GAME_STATES.PLAYER_TURN) return state;
       if (state.selectedCardIds.length !== state.cardsToSelect) return state;
 
-      // ***** NOVA LÓGICA DE BUST IMPLEMENTADA AQUI *****
-      // Verificamos se a seleção do jogador estourou NO MOMENTO do STAND.
       if (state.selectedValue > 21) {
-        // Se a seleção estoura, o turno acaba e vai direto para a pontuação.
         return { ...state, gameState: GAME_STATES.SCORING };
       }
 
-      // Se a seleção for válida (não estourou), o jogo continua para o turno do dealer.
       return { ...state, gameState: GAME_STATES.DEALER_TURN, previewChips: 0, previewMult: 0 };
     }
 
@@ -95,9 +91,6 @@ export function roundReducer(state, action) {
       const { chips, mult } = getScoreBreakdown(selectedCards, state.activeJokers);
       const newSelectedValue = calculateHandValue(selectedCards);
 
-      // ***** LÓGICA DE BUST REMOVIDA DAQUI *****
-      // A seleção de cartas agora apenas atualiza os valores,
-      // sem mudar o estado do jogo. Isso permite ao jogador testar combinações.
       return { 
         ...state, 
         selectedCardIds: newSelection,

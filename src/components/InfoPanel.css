@@ -117,3 +117,20 @@
   border-color: var(--color-accent-gold-border);
   text-shadow: 1px 1px var(--color-accent-gold-shadow);
 }
+
+/* --- ESTILOS DO DEV MODE --- */
+
+.dev-toggle-button {
+  margin-top: 10px;
+  padding: 5px;
+  background-color: transparent;
+  border: 1px solid var(--color-panel-border);
+  color: var(--text-secondary);
+  font-size: 10px;
+  cursor: pointer;
+}
+
+.dev-toggle-button:hover {
+  background-color: var(--color-panel-item);
+  color: var(--text-primary);
+}

@@ -1,0 +1,35 @@
+/* src/components/ConsumableSlot.css */
+
+.consumable-slot {
+  width: 60px;
+  height: 85px;
+  border: 2px dashed #5a6378;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.consumable-slot:not(.empty):hover {
+  border-color: #a0a8b8;
+  transform: scale(1.08);
+}
+
+.consumable-slot img {
+  width: 90%;
+  height: 90%;
+  object-fit: contain;
+}
+
+.consumable-slot.disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+  filter: grayscale(80%);
+}
+
+.consumable-slot.disabled:hover {
+    transform: none;
+    border-color: #5a6378;
+}

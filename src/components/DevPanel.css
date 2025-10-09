@@ -1,0 +1,36 @@
+/* src/components/DevPanel.css */
+
+.dev-panel {
+  background-color: rgba(30, 30, 40, 0.85);
+  border: 2px solid #5a6378;
+  border-radius: 8px;
+  padding: 10px;
+  margin-top: auto; /* Empurra para o final do painel de info */
+}
+
+.dev-panel h4 {
+  text-align: center;
+  margin-bottom: 10px;
+  font-size: 0.9rem;
+  color: #a0a8b8;
+}
+
+.dev-buttons-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.dev-panel button {
+  background-color: #434b50;
+  color: #e0e0e0;
+  border: 1px solid #5a6378;
+  padding: 8px;
+  font-size: 0.75rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.dev-panel button:hover {
+  background-color: #5a6378;
+}

@@ -9,15 +9,18 @@
 
 .game-board {
   flex-grow: 1;
-  background-color: var(--color-green-table);
-  background-image: radial-gradient(circle, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+  /* COR DE FUNDO REMOVIDA */
+  background-color: transparent; 
+  /* Efeito de grade sutil mantido, mas com menos opacidade */
+  background-image: radial-gradient(circle, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
   background-size: 15px 15px;
   position: relative;
 }
 
 .info-panel {
   width: 280px;
-  background-color: var(--color-panel-bg);
+  /* COR DE FUNDO REMOVIDA */
+  background-color: transparent;
   border-right: 4px solid var(--color-panel-item);
   display: flex;
   flex-direction: column;

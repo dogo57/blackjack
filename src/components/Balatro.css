@@ -6,8 +6,14 @@
   left: 0;
   width: 100%;
   height: 100%;
-  z-index: 0; /* Garante que fique atrás de outros elementos com z-index > 0 */
-  overflow: hidden; /* Previne que o canvas vaze para fora da div */
+  /* 
+    MUDANÇA CRUCIAL: 
+    Em vez de -1, usamos 0. Isso mantém o fundo na camada mais baixa DENTRO do seu container,
+    mas NÃO atrás dele. Os outros elementos (painel, tabuleiro) irão naturalmente
+    renderizar por cima dele.
+  */
+  z-index: 0; 
+  overflow: hidden;
 }
 
 .balatro-container canvas {

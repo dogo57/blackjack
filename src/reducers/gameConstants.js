@@ -11,12 +11,16 @@ export const GAME_STATES = {
   GAME_OVER: 'GAME_OVER',
 };
 
+// ***** INÍCIO DA ALTERAÇÃO *****
+
 export const BLINDS = [
-    { targetScore: 150, hands: 4, money: 10 },
-    { targetScore: 800, hands: 4, money: 15 },
+    { targetScore: 50, hands: 4, money: 10 },    // Alterado de 150 para 50
+    { targetScore: 150, hands: 4, money: 15 },   // Alterado de 800 para 150
     { targetScore: 2000, hands: 3, money: 20 },
     { targetScore: 5000, hands: 3, money: 25 },
 ];
+
+// ***** FIM DA ALTERAÇÃO *****
 
 export const initialState = {
   gameState: GAME_STATES.BETTING,
@@ -40,4 +44,8 @@ export const initialState = {
   previewMult: 0,
   selectedCardIds: [],
   cardsToSelect: 2,
+// ***** INÍCIO DA ALTERAÇÃO *****
+  consumables: [], // Array para guardar as cartas de Tarô
+  targetingMode: null, // Objeto que descreve a mira ativa, ex: { tarotId: '...', targetsNeeded: 2, selectedTargets: [] }
+  // ***** FIM DA ALTERAÇÃO *****
 };
